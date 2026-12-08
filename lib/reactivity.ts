@@ -111,8 +111,11 @@ export function untracked<T>(value: () => T): T {
   return val;
 }
 
-export function computed<T>(computation: () => T): Signal<T> {
-  const value = signal(undefined as T);
+export function computed<T>(
+  computation: () => T,
+  config?: { equal: (previous: T, value: T) => boolean },
+): Signal<T> {
+  const value = signal(undefined as T, config);
   effect(() => value.set(computation()));
   return value;
 }
