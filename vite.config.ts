@@ -4,7 +4,7 @@ import { defineConfig } from "vite";
 export default defineConfig({
   resolve: {
     alias: {
-      $: resolve(import.meta.dirname, "lib"),
+      reago: resolve(import.meta.dirname, "lib"),
       "@": resolve(import.meta.dirname, "src"),
     },
   },
