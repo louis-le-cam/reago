@@ -22,6 +22,10 @@
     "./input": {
       "import": "./dist/input.js",
       "require": "./dist/input.cjs"
+    },
+    "./router": {
+      "import": "./dist/router.js",
+      "require": "./dist/router.cjs"
     }
   },
   "devDependencies": {

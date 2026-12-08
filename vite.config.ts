@@ -15,6 +15,7 @@ export default defineConfig({
         reactivity: resolve(import.meta.dirname, "lib/reactivity.ts"),
         element: resolve(import.meta.dirname, "lib/element.ts"),
         input: resolve(import.meta.dirname, "lib/input.ts"),
+        router: resolve(import.meta.dirname, "lib/router.ts"),
       },
       name: "reago",
     },

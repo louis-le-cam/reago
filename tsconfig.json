@@ -12,6 +12,7 @@
       "reago/reactivity": ["./lib/reactivity.ts"],
       "reago/element": ["./lib/element.ts"],
       "reago/input": ["./lib/input.ts"],
+      "reago/router": ["./lib/router.ts"],
       "@/*": ["./src/*"]
     },
 
