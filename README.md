@@ -34,6 +34,27 @@ function counter(): Component {
 }
 ```
 
+### Two-way input binding
+
+```ts
+function inputBinding(): Component {
+  const name = signal("");
+
+  return html.div(
+    html.div(
+      "Enter your name : ",
+      html.input(attr("type", "text"), bindTextInput(name)),
+      html.button(
+        on("click", () => name.set("")),
+        "clear",
+      ),
+    ),
+    "Your name is : ",
+    name,
+  );
+}
+```
+
 ### Asynchronous resource
 
 ```ts
