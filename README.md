@@ -55,6 +55,30 @@ function inputBinding(): Component {
 }
 ```
 
+### URL routing
+
+```ts
+function app(): Component {
+  return router([
+    { path: "/home", component: homePage },
+    { path: "/profile", component: profilePage },
+    { component: notFoundPage },
+  ]);
+}
+
+function homePage(): Component {
+  return "Home page";
+}
+
+function profilePage(): Component {
+  return "Profile page";
+}
+
+function notFoundPage(): Component {
+  return "404 Not Found";
+}
+```
+
 ### Asynchronous resource
 
 ```ts

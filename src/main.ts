@@ -2,6 +2,7 @@ import { type Component, mountOn } from "reago";
 import { attr, html, on } from "reago/element";
 import { bindTextInput } from "reago/input";
 import { signal } from "reago/reactivity";
+import { router } from "reago/router";
 
 mountOn(document.body, app);
 
@@ -11,8 +12,17 @@ function app(): Component {
       html.h1("reago"),
       html.p("A small and simple reactive web framework"),
     ),
-    counter,
-    inputBinding,
+    html.nav(
+      html.li(html.a(attr("href", "/"), "home")),
+      html.li(html.a(attr("href", "/counter"), "counter")),
+      html.li(html.a(attr("href", "/input"), "input")),
+    ),
+    router([
+      { path: "/", component: "" },
+      { path: "/counter", component: counter },
+      { path: "/input", component: inputBinding },
+      { component: html.h2("404 Not Found") },
+    ]),
   ];
 }
 
