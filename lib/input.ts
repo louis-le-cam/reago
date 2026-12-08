@@ -1,5 +1,5 @@
-import { on, type Patch, patch, prop } from "./element";
-import type { WriteSignal } from "./reactivity";
+import { on, type Patch, patch, prop } from "./element.ts";
+import type { WriteSignal } from "./reactivity.ts";
 
 export function bindTextInput(value: WriteSignal<string>): Patch {
   return patch(
