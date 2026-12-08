@@ -9,11 +9,14 @@ export interface Route {
 export function router(routes: Route[]): Component {
   const url = interceptedUrlSignal();
 
-  return computed(() => {
-    const currentUrl = url();
-    const route = routes.find((route) => routeMatches(currentUrl, route));
-    return route === undefined ? [] : route.component;
-  });
+  return computed(
+    () => {
+      const currentUrl = url();
+      const route = routes.find((route) => routeMatches(currentUrl, route));
+      return route === undefined ? [] : route.component;
+    },
+    { equal: () => false },
+  );
 }
 
 function routeMatches(url: URL, route: Route): boolean {
