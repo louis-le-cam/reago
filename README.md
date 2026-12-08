@@ -75,7 +75,7 @@ function pokemons(): Component {
   const page = signal(0);
   const pokemons = resource(
     () => ({ page: page() }),
-    async ({ page }) => fetchPokemons(page),
+    async ({ page }) => await fetchPokemons(page),
   );
 
   const previousPage = () => page.set(Math.max(page() - 1, 0));
