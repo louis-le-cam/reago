@@ -11,6 +11,7 @@
       "reago": ["./lib/index.ts"],
       "reago/reactivity": ["./lib/reactivity.ts"],
       "reago/element": ["./lib/element.ts"],
+      "reago/input": ["./lib/input.ts"],
       "@/*": ["./src/*"]
     },
 

@@ -18,6 +18,10 @@
     "./element": {
       "import": "./dist/element.js",
       "require": "./dist/element.cjs"
+    },
+    "./input": {
+      "import": "./dist/input.js",
+      "require": "./dist/input.cjs"
     }
   },
   "devDependencies": {
