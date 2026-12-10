@@ -147,10 +147,7 @@ export function resource<Inputs, T>(
         return;
       }
 
-      // TODO: Maybe implement equality check in signals
-      if (!untracked(hasValue)) {
-        hasValue.set(true);
-      }
+      hasValue.set(true);
 
       value.set(val);
     });
